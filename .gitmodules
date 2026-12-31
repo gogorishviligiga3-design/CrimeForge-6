@@ -1,0 +1,3 @@
+[submodule "third_party/save-garage"]
+	path = third_party/save-garage
+	url = https://github.com/NotHGM/save-garage.git
